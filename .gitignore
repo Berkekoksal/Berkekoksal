@@ -1,0 +1,5 @@
+node_modules/
+profile/data/
+# Never publish an original photo.
+profile/avatar.*
+.DS_Store

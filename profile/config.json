@@ -1,0 +1,23 @@
+{
+  "username": "Berkekoksal",
+  "shortName": "BERKE",
+  "fullName": "Kadir Berke Köksal",
+  "role": "Computer Engineer · Full Stack Developer",
+  "location": "",
+  "about": [
+    { "message": "Build modern, scalable and maintainable systems", "date": "today" },
+    { "message": "Work on demoCRMBackend, a CRM API in FastAPI", "date": "Jul 2026" },
+    { "message": "Work on LoRaBackend, live energy telemetry", "date": "Jun 2026" },
+    { "message": "Push front-end practice projects to GitHub", "date": "2024" }
+  ],
+  "stack": ["React", "TypeScript", "JavaScript", "HTML5", "CSS", "Tailwind CSS", "Node.js", "NestJS",
+            "PostgreSQL", "MySQL", "Firebase", "Azure", "Docker", "Git", "Python", "C#"],
+  "stats": ["contributions", "commits", "repos", "followers", "stars"],
+  "projects": [
+    { "name": "demoCRMBackend", "url": "https://github.com/Berkekoksal/demoCRMBackend", "description": "CRM API for a staffing agency.", "language": "Python", "tags": ["FastAPI", "PostgreSQL"] },
+    { "name": "LoRaBackend", "url": "https://github.com/Berkekoksal/LoRaBackend", "description": "Live electricity monitoring over LoRa.", "language": "JavaScript", "tags": ["Express", "Socket.IO"] },
+    { "name": "uitzendCRMv2", "url": "https://github.com/Berkekoksal/uitzendCRMv2", "description": "Staffing CRM with a worker portal.", "language": "TypeScript", "tags": ["React", "Prisma"] },
+    { "name": "Flight_Radar", "url": "https://github.com/Berkekoksal/Flight_Radar", "description": "Flights on a map and in a list.", "language": "JavaScript", "tags": ["React", "Leaflet"] }
+  ],
+  "links": [{ "label": "Email", "icon": "mail", "url": "mailto:berkekoksal02@gmail.com" }]
+}
