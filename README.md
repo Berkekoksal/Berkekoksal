@@ -9,8 +9,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: React, TypeScript, JavaScript, HTML5, CSS, Tailwind CSS, Node.js, NestJS, PostgreSQL, MySQL, Firebase, Azure, Docker, Git, Python, C#"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 1,183 contributions, 39 commits, 37 repos, 78 followers, 4 stars"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 37%, HTML 31%, CSS 17%, TypeScript 6%, Python 3%, Other 6%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 1,183 contributions, 39 commits, 37 repos, 76 followers, 4 stars"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 46%, Python 20%, JavaScript 12%, HTML 10%, CSS 9%, Other 3%"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,183 contributions in the last year. Current streak 0 days, longest streak 24 days"></picture>
